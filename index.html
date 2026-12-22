@@ -88,11 +88,22 @@
       .viva p{font-size:.9rem;margin-bottom:10px;line-height:1.5;}
       .viva code{background:var(--bg);padding:2px 6px;border-radius:4px;font-family:monospace;color:var(--ink);}
       .fn{color:var(--mu);font-size:.8rem;margin-top:22px;line-height:1.5;}
+
+      .brand-header{display:flex;align-items:center;gap:14px;margin:0 0 8px}
+      .brand-logo{width:76px;height:76px;flex:0 0 76px;object-fit:contain}
+      .brand-copy{min-width:0}
+      .brand-copy h1{margin:0 0 6px}
+      @media(max-width:420px){.brand-header{gap:10px}.brand-logo{width:60px;height:60px;flex-basis:60px}.brand-copy h1{font-size:1.35rem}}
     </style>
   </head>
    <body>
-     <h1>Fuel Efficiency & Cost Analysis System</h1>
-     <p class="sub">Chemistry + IT Mini Project: X-Ray Engine, 4-Vehicle Comparison, and Fuel Analysis</p>
+     <header class="brand-header" aria-label="Fuel Efficiency and Cost Analysis System">
+       <img class="brand-logo" src="logo.svg" alt="Fuel Efficiency and Cost Analysis System logo" width="76" height="76">
+       <div class="brand-copy">
+         <h1>Fuel Efficiency & Cost Analysis System</h1>
+         <p class="sub">Chemistry + IT Mini Project: X-Ray Engine, 4-Vehicle Comparison, and Fuel Analysis</p>
+       </div>
+     </header>
      
      <h2>Core Mathematical Formulas</h2>
      <div class="def-grid" style="margin-bottom: 20px;">
