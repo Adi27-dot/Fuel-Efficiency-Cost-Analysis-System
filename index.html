@@ -93,7 +93,30 @@
       .brand-logo{width:76px;height:76px;flex:0 0 76px;object-fit:contain}
       .brand-copy{min-width:0}
       .brand-copy h1{margin:0 0 6px}
-      @media(max-width:420px){.brand-header{gap:10px}.brand-logo{width:60px;height:60px;flex-basis:60px}.brand-copy h1{font-size:1.35rem}}
+      @media(max-width:560px){
+        body{padding:16px 12px 32px}
+        .brand-header{gap:10px;align-items:flex-start}
+        .brand-logo{width:56px;height:56px;flex-basis:56px}
+        .brand-copy h1{font-size:1.3rem}
+        .brand-copy .sub{font-size:.82rem;margin-bottom:12px}
+        .main>.grid{grid-template-columns:1fr!important}
+        .card{grid-template-columns:1fr}
+        .card .w,.card h3{grid-column:1}
+        .seg{flex-wrap:wrap}
+        .seg button{flex:1 1 100%;min-height:44px}
+        .calc{grid-template-columns:1fr}
+        .calc dl{grid-column:1}
+        .hl{flex-wrap:wrap}
+        .tag{white-space:normal}
+        .tw{max-width:100%;overscroll-behavior-x:contain}
+        .chem-note{line-height:1.5}
+        .eq-box{overflow-wrap:anywhere}
+      }
+      @media(max-width:360px){
+        .brand-copy h1{font-size:1.15rem}
+        .brand-logo{width:48px;height:48px;flex-basis:48px}
+        .main,.card,.hr,.calc,.viva,.def-card{padding:11px}
+      }
     </style>
   </head>
    <body>
