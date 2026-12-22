@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adi27-dot.github.io/Fuel-Efficiency-Cost-Analysis-System/sitemap.xml
