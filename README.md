@@ -1,5 +1,10 @@
 # Fuel Efficiency & Cost Analysis System
 
+<p align="center">
+  <img src="logo.svg" alt="Fuel Efficiency & Cost Analysis System logo" width="150">
+</p>
+
+
 An interactive **Chemistry + IT mini-project** for exploring vehicle fuel efficiency, trip expenses, combustion chemistry, and estimated carbon dioxide (CO₂) emissions.
 
 **Live Website:** https://adi27-dot.github.io/Fuel-Efficiency-Cost-Analysis-System/
